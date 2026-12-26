@@ -1,10 +1,21 @@
-# Reservestock 操作プラグイン
+# リザスト for Claude Code
 
-リザスト（予約・メルマガ・顧客管理サービス https://www.reservestock.jp/ ）を Claude Code から操作するプラグインのマーケットプレイスです。
+クラウドリンク株式会社が提供するリザストの参照専用プラグインです。
+リザストにログインしてイベント、個別予約、メルマガの有効読者数を確認できます。
 
+## インストール
+
+最新版の Claude Code を使い、ターミナルで以下を実行します。
+
+```sh
+claude plugin install reservestock --marketplace https://mcp.reservestock.jp/claude/marketplace.json
 ```
-/plugin marketplace add junpeisouma-hash/reservestock
-/plugin install reservestock@reservestock
-```
 
-詳しくは [reservestock/README.md](reservestock/README.md) を見てください。
+Claude Code の `/mcp` で reservestock を選択し、同じ端末で認証します。
+[詳しい手順と利用例](reservestock/README.md)
+
+## 旧版をご利用の方へ
+
+このブランチの 1.0.0 はブラウザーで参照を許可する方式です。書き込みはできません。
+従来の API 実行キーを使う 0.2.0 は main ブランチに残しています。
+プラグイン本体の利用条件は [reservestock/LICENSE](reservestock/LICENSE) をご覧ください。

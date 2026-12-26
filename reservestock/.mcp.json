@@ -2,10 +2,7 @@
   "mcpServers": {
     "reservestock": {
       "type": "http",
-      "url": "https://www.reservestock.jp/api/mcp",
-      "headers": {
-        "Authorization": "Bearer ${user_config.api_key}"
-      }
+      "url": "https://mcp.reservestock.jp/chatgpt/mcp"
     }
   }
 }

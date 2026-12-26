@@ -1,49 +1,28 @@
-# Reservestock 操作プラグイン（Claude Code 用）
+# リザスト for Claude Code
 
-Claude Code から、リザストのメルマガ・イベント・個別予約・顧客などをAPIで参照・操作できるようにするプラグインです。
+リザストの事業者アカウントでログインすると、イベントの申込状況や個別予約の予定、メルマガの有効読者数を確認できます。提供元はクラウドリンク株式会社です。
 
-## 必要なもの
+## インストール
 
-- Claude Code（CLI またはデスクトップアプリ）
-- リザストの API実行キー（管理画面「API設定」 https://www.reservestock.jp/api_config で発行）
-  - 参照だけなら「参照専用」、作成・更新もさせるなら必要な機能に「変更・実行」を付けたキーにしてください。
+Claude Code の最新版を使い、ターミナルで次のコマンドを実行してください。
 
-## 入れ方
-
-Claude Code で次を実行します。
-
-```
-/plugin marketplace add junpeisouma-hash/reservestock
-/plugin install reservestock@reservestock
+```sh
+claude plugin install reservestock --marketplace https://mcp.reservestock.jp/claude/marketplace.json
 ```
 
-デスクトップアプリでは、入力欄の「＋」→「プラグイン」から追加することもできます。
+Claude Code を起動し、すでに起動中の場合は `/reload-plugins` を実行します。`/mcp` で reservestock を選んで認証を開始してください。同じ端末のブラウザーでリザストにログインし、アカウント名と「Claude Code」の表示を確認して「参照を許可する」を選びます。API キーやパスワードを会話に貼り付ける必要はありません。
 
-有効化するときに「リザスト API実行キー」を聞かれるので、発行したキーを貼り付けます（OSの資格情報ストアに保存され、設定ファイルには書かれません）。入れた後は Claude Code を再起動するか `/reload-plugins` を実行してください。
+## 質問例
 
-## 使い方
+- 接続中のリザストのアカウント名と使用地域を教えて。
+- 今週開催する単発イベントの名前、参加人数、定員を一覧にして。
+- 明日の個別予約を時刻順に並べて。
+- メルマガごとの有効読者数を教えて。
 
-普段どおりに頼むだけです。
+## データと権限
 
-- 「リザストのメルマガ一覧を見せて」
-- 「来週のイベントの申込者数を教えて」
-- 「◯◯メルマガに、このテーマで記事の下書きを作って」
-- 「イベント12345の告知文の誤字を直して」
+Claude Code からリザストのサーバーに照会し、参照した項目を Claude に返します。接続は参照専用です。予約の変更、参加者名簿の取得、メルマガの配信はできません。接続先 URL の `/chatgpt/mcp` は複数のクライアントで共用するリザストの参照用エンドポイントです。
 
-配信・メール送信・削除・入金確認・返金など取り消せない操作は、実行前に内容を示して確認を求めます。また Claude Code の許可設定で、変更系ツール（`api_post`）の実行ごとに許可を求めるようにできます。
+接続の管理には `/mcp` を使います。削除する場合は `claude plugin uninstall reservestock@reservestock-jp` を実行してください。
 
-## 中身
-
-| ファイル | 役割 |
-|---|---|
-| `.claude-plugin/plugin.json` | プラグイン定義（APIキーの入力欄） |
-| `.mcp.json` | リザストのMCP窓口（https://www.reservestock.jp/api/mcp）への接続設定 |
-| `skills/reservestock/SKILL.md` | Claude への操作手順 |
-
-MCPツール（リザスト側の窓口が提供）:
-
-- `reference` … APIリファレンス（AIエージェント用）を検索
-- `api_get` … GET で参照
-- `api_post` … POST で作成・更新・削除・配信
-
-このプラグイン自体はプログラムを含みません。APIキーは Authorization ヘッダーでリザストの窓口に送られ、窓口はキーの権限・月間回数の範囲で既存のAPIを呼びます。
+[リザスト](https://www.reservestock.jp/) ｜ [利用規約・プライバシー](https://www.reservestock.jp/service_provider_sessions/provacy_policy) ｜ [お問い合わせ](https://www.reservestock.jp/inquiries)

@@ -1,26 +1,12 @@
 {
   "name": "reservestock",
-  "version": "0.2.0",
-  "description": "Reservestock 操作プラグイン：リザストのAPIで、メルマガ・イベント・個別予約・顧客などを Claude Code から参照・操作する",
+  "version": "1.0.0",
+  "description": "リザストのイベントと参加人数、個別予約の日程、メルマガの有効読者数を日本語で確認できます。",
   "author": {
-    "name": "リザスト"
+    "name": "クラウドリンク株式会社",
+    "url": "https://www.reservestock.jp/"
   },
-  "homepage": "https://www.reservestock.jp/api_config",
-  "keywords": [
-    "reservestock",
-    "リザスト",
-    "api"
-  ],
-  "userConfig": {
-    "api_key": {
-      "type": "string",
-      "title": "リザスト API実行キー",
-      "description": "リザスト管理画面「API設定」(https://www.reservestock.jp/api_config) で発行したキー（rs_live_...）",
-      "sensitive": true,
-      "required": true
-    }
-  },
-  "license": "MIT",
-  "icon": "assets/icon.png",
-  "privacyPolicyUrl": "https://www.reservestock.jp/service_provider_sessions/provacy_policy"
+  "homepage": "https://www.reservestock.jp/",
+  "privacyPolicyUrl": "https://www.reservestock.jp/service_provider_sessions/provacy_policy",
+  "keywords": ["リザスト", "リザーブストック", "reservestock", "予約", "イベント", "メルマガ"]
 }
