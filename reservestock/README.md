@@ -1,6 +1,6 @@
 # リザスト for Claude Code
 
-リザストの事業者アカウントでログインすると、イベントの申込状況や個別予約の予定、メルマガの有効読者数を確認できます。提供元はクラウドリンク株式会社です。
+リザストの事業者アカウントでログインすると、イベントの申込状況や個別予約の予定、メルマガの有効読者数を確認できます。提供元は[クラウドリンク株式会社（cloudlink.inc）](https://www.cloudlink.co.jp/)です。
 
 ## 初回接続
 
@@ -12,6 +12,10 @@ Claude Code の接続管理でリザストを選び、同じ端末のブラウ�
 - 今週開催する単発イベントの名前、参加人数、定員を一覧にして。
 - 明日の個別予約を時刻順に並べて。
 - メルマガごとの有効読者数を教えて。
+
+## English
+
+ReserveStock (リザスト) is a booking and newsletter service for Japanese service providers. This plugin lets you check event attendance, appointment schedules and active newsletter subscriber counts from Claude. To set it up, connect the reservestock connector, sign in to ReserveStock in your browser, confirm the account name and approve read-only access. The plugin cannot change bookings or send newsletters.
 
 ## データと権限
 
