@@ -1,6 +1,6 @@
 {
   "name": "reservestock",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "リザストのイベントと参加人数、個別予約の日程、メルマガの有効読者数を日本語で確認できます。",
   "author": {
     "name": "クラウドリンク株式会社",
