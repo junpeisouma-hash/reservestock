@@ -1,0 +1,20 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "reservestock",
+  "displayName": "リザスト（ReserveStock）",
+  "version": "1.0.0",
+  "description": "リザーブストック（リザスト）の個別予約やイベントの申込状況、メルマガの読者数を確認できます。リザストのアカウントと連携し、API実行キーで許可した範囲で、イベントの準備やメルマガの下書き作成も日本語で依頼できます。",
+  "logo": "assets/icon.png",
+  "suggestedPrompts": [
+    "今週の個別予約を日付ごとにまとめて",
+    "来月のイベントごとに申込人数と定員を教えて",
+    "メルマガごとの有効読者数を一覧にして"
+  ],
+  "author": {
+    "name": "クラウドリンク株式会社",
+    "url": "https://www.cloudlink.co.jp/"
+  },
+  "homepage": "https://www.reservestock.jp/",
+  "repository": "https://github.com/junpeisouma-hash/reservestock/tree/antigravity",
+  "keywords": ["リザスト", "リザーブストック", "reservestock", "予約", "イベント", "メルマガ", "顧客管理"]
+}

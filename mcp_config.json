@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "api": {
+      "url": "https://www.reservestock.jp/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${RESERVESTOCK_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "RESERVESTOCK_API_KEY",
+          "title": "リザスト API実行キー",
+          "description": "リザストの「API実行キー」で発行した専用キーを入力します。予定の確認だけなら参照専用を選んでください。",
+          "link": "https://www.reservestock.jp/api_config"
+        }
+      ]
+    }
+  }
+}
