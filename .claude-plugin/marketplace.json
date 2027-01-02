@@ -9,7 +9,8 @@
   "plugins": [
     {
       "name": "reservestock",
-      "version": "1.0.3",
+      "displayName": "リザーブストック",
+      "version": "1.0.4",
       "description": "リザストのイベントと参加人数、個別予約の日程、メルマガの有効読者数を日本語で確認できます。",
       "source": "./reservestock"
     }
