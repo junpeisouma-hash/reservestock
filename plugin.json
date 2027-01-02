@@ -1,8 +1,8 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "reservestock",
-  "displayName": "リザスト（ReserveStock）",
-  "version": "1.0.0",
+  "displayName": "リザーブストック（リザスト）",
+  "version": "1.0.1",
   "description": "リザーブストック（リザスト）の個別予約やイベントの申込状況、メルマガの読者数を確認できます。リザストのアカウントと連携し、API実行キーで許可した範囲で、イベントの準備やメルマガの下書き作成も日本語で依頼できます。",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
